@@ -45,7 +45,7 @@ prisma/schema.prisma    users, analyses, API keys, usage logs, webhook endpoints
 
 ```bash
 npm install
-cp .env.example .env.local   # DATABASE_URL, Clerk, Polar, Upstash, AI provider keys
+# create .env.local with DATABASE_URL plus Clerk, Polar, Upstash and AI provider keys
 npx prisma migrate dev
 npm run dev
 ```
